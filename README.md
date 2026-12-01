@@ -1,10 +1,10 @@
-# 机场优惠码汇总（2026）：25 家机场最新优惠码与折扣
+# 机场优惠码汇总（2026）：27 家机场最新优惠码与折扣
 
 > 网站：**[jichangdongtai.com（机场动态）](https://jichangdongtai.com/)** · 机场跑路预警、优惠码、新机场与涨价公告
 
-下面整理了 25 家机场目前可用的优惠码。下单时在结算页填写优惠码即可立减，一般适用于月付、季付和半年付（年付通常不能用）。每家的完整套餐、用券后价格和填写步骤，点「查看套餐和用法」。
+下面整理了 27 家机场目前可用的优惠码。下单时在结算页填写优惠码即可立减，一般适用于月付、季付和半年付（年付通常不能用）。每家的完整套餐、用券后价格和填写步骤，点「查看套餐和用法」。
 
-优惠码和价格以各机场官网结算页为准，数据更新于 2026-11-20。最新版本见 **[机场优惠码汇总](https://jichangdongtai.com/youhuima/)**。
+优惠码和价格以各机场官网结算页为准，数据更新于 2026-12-01。最新版本见 **[机场优惠码汇总](https://jichangdongtai.com/youhuima/)**。
 
 ## 优惠码一览
 
@@ -35,6 +35,8 @@
 | 浪网 | `lw888` | 立减 20% | ¥30 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/langwang/) |
 | 灵动云 | `wsj888` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/lingdongyun/) |
 | 隐形人 | `Double1` | 立减 12% | ¥24 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/yinxingren/) |
+| 榴莲云 | `ll88` | 立减 30% | ¥24 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/liulianyun/) |
+| 闪电鼠 | `sd88` | 立减 20% | ¥19.88 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/shandianshu/) |
 
 标有「⚠️ 近期有反馈」的机场，近期有用户反馈使用问题，购买前请先看 [机场跑路名单](https://jichangdongtai.com/paolu-mingdan/)。
 
