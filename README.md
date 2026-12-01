@@ -23,7 +23,7 @@
 | 唯兔云 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `weitu666` | 立减 10% | ¥19.9 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/weituyun/) |
 | 星岛梦 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `2happy80` | 立减 20% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/xingdaomeng/) |
 | U1S1 | `U1S1` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/u1s1/) |
-| 光速云 | `AMM` | 立减 15% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/guangsuyun/) |
+| 光速云 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `AMM` | 立减 15% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/guangsuyun/) |
 | 边缘节点 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `xk808` | 立减 20% | ¥15 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/bianyuan/) |
 | 二猫云 | `Tizizhinan` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/ermaoyun/) |
 | 宇宙云 | `YUZHOU553` | 立减 20% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/yuzhouyun/) |
