@@ -25,7 +25,7 @@
 | U1S1 | `U1S1` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/u1s1/) |
 | 光速云 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `AMM` | 立减 15% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/guangsuyun/) |
 | 边缘节点 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `xk808` | 立减 20% | ¥15 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/bianyuan/) |
-| 二猫云 | `Tizizhinan` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/ermaoyun/) |
+| 二猫云 [⚠️ 近期有反馈](https://jichangdongtai.com/paolu-mingdan/) | `Tizizhinan` | 立减 20% | ¥20 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/ermaoyun/) |
 | 宇宙云 | `YUZHOU553` | 立减 20% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/yuzhouyun/) |
 | 快狸 | `kuaili996` | 立减 10% | ¥15 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/kuaili/) |
 | Sogo云 | `SOGO10000` | 立减 10% | ¥25 起 | [查看套餐和用法](https://jichangdongtai.com/youhuima/sogoyun/) |
